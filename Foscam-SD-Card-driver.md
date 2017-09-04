@@ -1,7 +1,10 @@
 Going to write down my ideas about the SD Card here.
+
 Foscam is a camera (in & outside) which has the possibility to add an SD Card into a slot.
+
 However this is proprietary. Partially I would think, because at least it can't be mounted in neither Windows nor Linux.
 You could go to the user interface & "mount" it (start an FTP service on the camera).
+
 
 My ideas are:
 - the camera is based on a Linux/Android model (why re-invent the wheel right?)
