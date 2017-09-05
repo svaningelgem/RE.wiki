@@ -22,3 +22,4 @@ My ideas are:
    * mkdosfs msdos.fat (need dosfstools for this)
 - Found the device driver project I knew before again: https://github.com/dokan-dev/dokany/releases
   This one should be OK to create a device driver which is capable of mounting the filesystem of the SD card.
+- Seems like the first 512 bytes on the Foscam SD card are something else. There are not merely 0's, so maybe it's something important... I don't know. Next try would be to strip these first bytes off and try to mount it then.
