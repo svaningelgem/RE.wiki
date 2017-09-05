@@ -15,3 +15,10 @@ My ideas are:
 - Dumped the SD Drive and it looks a lot like a FAT32/mkdosfs filesystem. Probably they just zeroed the first bytes on the disc and loaded these always by default in memory. Maybe based on the drive telemetry they or so? I don't know yet.
 - Drive is not encrypted (movies can be found on it as-is).
 --> Next step: create a drive on Linux, format it as mkdosfs & dump it. Compare the headers.
+
+2017-09-05:
+- Creating a 16G msdos FAT32 disk on Linux:
+   * dd if=/dev/zero of=msdos.fat bs=1000000 count=16000
+   * mkdosfs msdos.fat (need dosfstools for this)
+- Found the device driver project I knew before again: https://github.com/dokan-dev/dokany/releases
+  This one should be OK to create a device driver which is capable of mounting the filesystem of the SD card.
